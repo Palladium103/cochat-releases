@@ -1,0 +1,10 @@
+{
+  "versionCode": 43,
+  "versionName": "1.9.15",
+  "apkUrl": "https://github.com/Palladium103/cochat-releases/releases/download/v1.9.15/CoChat.apk",
+  "downloadPageUrl": "https://github.com/Palladium103/cochat-releases/releases/tag/v1.9.15",
+  "releaseNotes": "- Cloudflare Workers FCM HTTP v1 push relay (workers/push/)\n- Multi-device FCM token storage & updated Firestore rules\n- Client push notify hook with offline retry queue\n- Foreground notification deduplication across FCM and Firestore\n- Fix Vite static inlining of VITE_PUSH_WORKER_URL (.env.production)\n- Fix AuthContext mock in groupAdminDrawer test",
+  "minVersionCode": 43,
+  "forceUpdate": true,
+  "publishedAt": "2026-12-25T11:03:26.837Z"
+}
